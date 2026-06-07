@@ -1,0 +1,15 @@
+{
+  "sandbox_root": "E:/Newbie Warners/Main project/sandbox_env",
+  "banned_modules": [
+    "ctypes",
+    "pynput",
+    "winreg",
+    "shutil"
+  ],
+  "banned_substrings": [
+    "os.system",
+    "subprocess.Popen",
+    "rm -rf",
+    "del /f"
+  ]
+}
